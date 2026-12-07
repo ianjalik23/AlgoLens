@@ -78,7 +78,7 @@ Follow these steps to run AlgoLens locally.
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://ianjalik23.github.io/AlgoLens/
 ```
 
 **2. Navigate to the project folder**
@@ -103,9 +103,9 @@ You can also use the Live Server extension in VS Code if installed.
 
 Explore the live application:
 
-**[AlgoLens – Live Website](YOUR_GITHUB_PAGES_URL)**
+**[AlgoLens – Live Website](https://ianjalik23.github.io/AlgoLens/**
 
-*Replace `YOUR_GITHUB_PAGES_URL` with your actual GitHub Pages link after deployment.*
+*Replace `https://ianjalik23.github.io/AlgoLens/` with your actual GitHub Pages link after deployment.*
 
 ---
 
